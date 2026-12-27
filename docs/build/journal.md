@@ -9,3 +9,4 @@
 ## 2026-12-27 — Evals and gate merged as PR #21 (closes #10–#12); CI green
 ## 2026-12-27 — main protected: PR required, `tests` check required, enforce_admins on (#13)
 ## 2026-12-27 — Blocked: GitHub Project board — token still lacks the project scope; everything else done
+## 2026-12-27 — Board created in the web UI: https://github.com/users/yigaldf/projects/2 (16 tickets imported, 11 Done / 5 Todo, public, linked)

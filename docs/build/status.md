@@ -9,4 +9,4 @@
 | 4a Core | #20 (closes #3–#9) | parsing, validate, dedup, model, pipeline | 57 | 40m | budget rule sabotage-checked |
 | 4b Evals + gate | #21 (closes #10–#12) | 10 eval cases, grader, history, CI | 63 | 20m | CI green; evals skipped (no API key secret) |
 | 4c Protect main | this PR (closes #13) | main: PR + `tests` required, admins included | 63 | 5m | |
-| Board | — | GitHub Project | — | 5m | **blocked**: gh token lacks the `project` scope |
+| Board | this PR | [GitHub Project](https://github.com/users/yigaldf/projects/2): 16 tickets, 11 Done / 5 Todo, public, linked to the repo | 63 | 5m | made in the web UI (gh token has no `project` scope) |
